@@ -22,13 +22,13 @@
   ],
   "author": "mike",
   "license": "MIT",
-  "homepage": "https://github.com/mike/dsh-plugin-session-manager",
+  "homepage": "https://github.com/meikehao/dsh-plugin-session-manager",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mike/dsh-plugin-session-manager.git"
+    "url": "git+https://github.com/meikehao/dsh-plugin-session-manager.git"
   },
   "bugs": {
-    "url": "https://github.com/mike/dsh-plugin-session-manager/issues"
+    "url": "https://github.com/meikehao/dsh-plugin-session-manager/issues"
   },
   "peerDependencies": {
     "@deepseek-ai/dsh": ">=0.2.0"

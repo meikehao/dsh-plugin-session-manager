@@ -29,9 +29,9 @@
         "zh": "侧边栏面板与 Agent 工具：显示会话标题，支持单个/批量归档、恢复与永久删除。"
       },
       "author": "mike",
-      "homepage": "https://github.com/mike/dsh-plugin-session-manager",
+      "homepage": "https://github.com/meikehao/dsh-plugin-session-manager",
       "repository": {
-        "url": "https://github.com/mike/dsh-plugin-session-manager"
+        "url": "https://github.com/meikehao/dsh-plugin-session-manager"
       },
       "metadata": {
         "category": "session",
@@ -43,7 +43,7 @@
         {
           "version": "1.0.0",
           "publishTimestamp": 1796227320,
-          "source": { "type": "npm" },
+          "source": { "type": "git", "url": "https://github.com/meikehao/dsh-plugin-session-manager", "commit": "0000000000000000000000000000000000000000" },
           "engines": { "dsh": ">=0.2.0" }
         }
       ]
