@@ -43,7 +43,7 @@
         {
           "version": "1.0.0",
           "publishTimestamp": 1796227320,
-          "source": { "type": "git", "url": "https://github.com/meikehao/dsh-plugin-session-manager", "commit": "0000000000000000000000000000000000000000" },
+          "source": { "type": "git", "url": "https://github.com/meikehao/dsh-plugin-session-manager", "commit": "10478593514e70863d07c13b7c59c4d028293a16" },
           "engines": { "dsh": ">=0.2.0" }
         }
       ]
