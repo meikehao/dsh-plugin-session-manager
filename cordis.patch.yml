@@ -1,0 +1,8 @@
+# Bundle patch layer of dsh-plugin-session-manager
+#
+# The Host half registers the `session_manager` tool and the
+# `/session-manager` Web route; the Client half adds the sidebar panel.
+- insert:
+    - id: dsh-session-manager
+      name: "dsh-plugin-session-manager"
+      # disabled: true  # Uncomment to disable by default

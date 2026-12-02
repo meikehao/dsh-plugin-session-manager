@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH Community Plugins",
+    "zh": "DSH 社区插件"
+  },
+  "description": {
+    "en": "Community-maintained DeepSeek Harness bundles.",
+    "zh": "社区维护的 DeepSeek Harness 插件集合。"
+  },
+  "metadata": {
+    "categories": {
+      "utility": {
+        "title": { "en": "Utilities", "zh": "实用工具" }
+      },
+      "session": {
+        "title": { "en": "Session management", "zh": "会话管理" }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-session-manager",
+      "title": { "en": "Session Manager", "zh": "会话管理" },
+      "description": {
+        "en": "Sidebar panel and agent tool to list sessions with titles, archive/unarchive, and permanently delete them in bulk.",
+        "zh": "侧边栏面板与 Agent 工具：显示会话标题，支持单个/批量归档、恢复与永久删除。"
+      },
+      "author": "mike",
+      "homepage": "https://github.com/mike/dsh-plugin-session-manager",
+      "repository": {
+        "url": "https://github.com/mike/dsh-plugin-session-manager"
+      },
+      "metadata": {
+        "category": "session",
+        "keywords": ["session", "session-manager", "cleanup", "archive", "delete"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796227320,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.0" }
+        }
+      ]
+    }
+  ]
+}
